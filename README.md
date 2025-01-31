@@ -25,7 +25,7 @@
 ## 🎮 Instalacja i Uruchomienie
 1. **Sklonuj repozytorium**
    ```sh
-   git clone https://github.com/yourusername/your-vr-game.git
+   git clone https://github.com/Tobiugi/EscapeRoom/edit/main
    cd your-vr-game
    ```
 2. **Zainstaluj zależności**
