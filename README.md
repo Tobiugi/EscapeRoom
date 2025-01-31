@@ -26,7 +26,6 @@
 1. **Sklonuj repozytorium**
    ```sh
    git clone https://github.com/Tobiugi/EscapeRoom.git
-   cd your-vr-game
    ```
 2. **Zainstaluj zależności**
    - Jeśli używasz Unity, otwórz projekt w Unity Hub.
