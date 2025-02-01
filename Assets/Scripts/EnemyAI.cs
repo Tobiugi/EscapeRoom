@@ -37,6 +37,7 @@ public class EnemyAI : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        GameOver();
         if (other.CompareTag("Player") && !gameOver)
         {
             GameOver();
