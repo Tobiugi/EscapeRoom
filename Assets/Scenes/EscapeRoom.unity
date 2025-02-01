@@ -1042,19 +1042,6 @@ MonoBehaviour:
   m_DefaultActionMap: Menu
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
---- !u!65 &120045300
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 120045285}
-  m_Material: {fileID: 0}
-  m_IsTrigger: 1
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Size: {x: 10, y: 1, z: 10}
-  m_Center: {x: 0, y: 2, z: 0}
 --- !u!1001 &128026415
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14375,10 +14362,10 @@ CapsuleCollider:
   m_Material: {fileID: 0}
   m_IsTrigger: 1
   m_Enabled: 1
-  m_Radius: 50
-  m_Height: 30
+  m_Radius: 10
+  m_Height: 40
   m_Direction: 1
-  m_Center: {x: 0, y: 10, z: 5}
+  m_Center: {x: 0, y: 15, z: 5}
 --- !u!1001 &2086201845
 PrefabInstance:
   m_ObjectHideFlags: 0
