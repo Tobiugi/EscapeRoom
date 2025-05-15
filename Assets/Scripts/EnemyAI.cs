@@ -11,6 +11,8 @@ public class EnemyAI : MonoBehaviour
     public float safeDistance = 2f; 
     private bool gameOver = false;
     public GameObject gameOverScreen;
+    public GameObject deathCanvas;
+    public float delayBeforeMenu = 3f;
 
     void Start()
     {
@@ -37,18 +39,22 @@ public class EnemyAI : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        GameOver();
         if (other.CompareTag("Player") && !gameOver)
         {
-            GameOver();
+            gameOver = true;
+            Debug.Log("Gracz zgin¹³!");
+
+            if (deathCanvas != null)
+                deathCanvas.SetActive(true);
+
+            StartCoroutine(LoadMenuAfterDelay());
         }
     }
 
-    void GameOver()
+    IEnumerator LoadMenuAfterDelay()
     {
-        gameOver = true;
-        agent.isStopped = true;
-        gameOverScreen.SetActive(true);
+        yield return new WaitForSeconds(delayBeforeMenu);
+        SceneManager.LoadScene("MainMenu");
     }
 
     public void RestartGame()
